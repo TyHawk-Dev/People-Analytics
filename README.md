@@ -50,7 +50,7 @@ Dashboard and Presentation files will be added once they are completed.
 - [x] Data Question Defined
 - [x] Data Downloaded
 - [x] IBM Data Cleaned
-- [ ] Peer Pay Comparison and Attrition Analysis
+- [x] Peer Pay Comparison and Attrition Analysis
 - [ ] JOLTS Data Preparation
 - [ ] JOLTS Trend Analysis
 - [ ] Power BI Dashboard

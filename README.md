@@ -9,7 +9,7 @@ A data analysis project that looks at whether employees who are paid below their
 **Supporting Questions**
 
 1. How does each employee's monthly income compare to peers in the same job role and level, and how large are the gaps?
-2. Do employees paid below their peer average leave at a higher rate than those paid at or above it, and does that hold across overtime, years since last promotion, and job satisfaction?
+2. Do employees paid below their peer median leave at a higher rate than those paid at or above it, and does that hold across overtime, years since last promotion, and job satisfaction?
 3. How have job openings, hires, quits, and total separations changed since 2019 across industries in the U.S. Bureau of Labor Statistics JOLTS data, and how does the attrition rate in the IBM data compare with current national rates?
 
 ## Data
@@ -40,9 +40,10 @@ A data analysis project that looks at whether employees who are paid below their
 
 ## Repository Contents
 
-| File                     | Description                                                                    |
-| ------------------------ | ------------------------------------------------------------------------------ |
-| `HR_Data_Analysis.ipynb` | The analysis notebook: data cleaning, analysis, and table exports for Power BI |
+| File                         | Description                                                                        |
+| ---------------------------- | ---------------------------------------------------------------------------------- |
+| `HR_Data_Analysis.ipynb`     | The analysis notebook: data cleaning, analysis, and table exports for Power BI     |
+| `docs/Capstone_Proposal.pdf` | The approved capstone proposal: question, data sources, deliverables, and schedule |
 
 Dashboard and Presentation files will be added once they are completed.
 
